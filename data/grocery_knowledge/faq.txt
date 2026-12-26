@@ -1,0 +1,23 @@
+
+Grocery Store FAQ
+
+Q: What products are available in the grocery store?
+A: The store sells rice, lentils, cooking oil, flour, sugar, salt, eggs, milk, vegetables, and other daily essentials.
+
+Q: Do you provide home delivery?
+A: Yes, the store provides home delivery within its delivery area.
+
+Q: What are the store opening hours?
+A: The store is open every day from 8:00 AM to 10:00 PM.
+
+Q: Can customers order products online?
+A: Yes, customers can contact the store or use its online ordering system to place orders.
+
+Q: Which languages does the grocery assistant support?
+A: The grocery assistant is designed to support both Bangla and English.
+
+Q: How can I contact the store?
+A: Customers can contact the store through its registered phone number or online communication channel.
+
+Q: দোকানে কি চাল পাওয়া যায়?
+A: হ্যাঁ, দোকানে চাল পাওয়া যায়। চালসহ ডাল, রান্নার তেল, আটা, চিনি, লবণ, ডিম, দুধ, শাকসবজি এবং অন্যান্য নিত্যপ্রয়োজনীয় পণ্য পাওয়া যায়।

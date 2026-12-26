@@ -1,0 +1,22 @@
+
+Grocery Store Policies
+
+1. Delivery Policy
+Home delivery is available within the store's delivery area.
+Delivery charges depend on the customer's location and order size.
+The delivery time is confirmed when the order is placed.
+
+2. Payment Policy
+Customers can pay using cash or supported digital payment methods.
+Payment must be completed according to the store's confirmed payment terms.
+
+3. Return and Refund Policy
+Customers should report damaged or incorrect products when they receive their order.
+Refunds or replacements are subject to store verification and approval.
+
+4. Product Availability Policy
+Product availability may change depending on current inventory.
+Customers should confirm availability before placing an order.
+
+5. Customer Support Policy
+Customers can contact the store for assistance with orders, products, delivery, and payment.

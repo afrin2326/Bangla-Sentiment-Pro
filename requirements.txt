@@ -8,3 +8,6 @@ pandas
 openpyxl
 bnunicodenormalizer
 requests
+chromadb
+sentence-transformers
+openai-whisper

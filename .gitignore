@@ -4,15 +4,54 @@ myenv/
 .venv/
 env/
 
-# Python cache
+# Python Cache
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# OS related files
+# OS Related Files
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Environments
+# Environments and Secrets
 .env
+.env.*
+!.env.example
 .flaskenv
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and Temporary Files
+*.log
+*.tmp
+temp/
+tmp/
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup Files
+*_backup.py
+*_backup.sql
+*_before_*.py
+
+# ChromaDB Vector Database
+vector_db/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Build and Distribution
+build/
+dist/
+*.egg-info/
